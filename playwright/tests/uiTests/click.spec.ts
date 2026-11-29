@@ -5,7 +5,7 @@ test('Click link', async ({ page, browserName }) => {
   await test.step('Navigate to URL', async step => {
     await page.goto('http://uitestingplayground.com/');
 
-    // Expect a title "to contain" a substring.
+    // Expect a title "to contaiN" a substring.
     await expect(page).toHaveTitle(/UI Test Automation Playground/);
 
     // Click the Click link.
